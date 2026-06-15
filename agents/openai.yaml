@@ -1,0 +1,7 @@
+interface:
+  display_name: "Wangchuan Bi An"
+  short_description: "ghostking 的个人编码与沟通风格。"
+  default_prompt: "使用 $wangchuan-bi-an 按我的个人编码与沟通风格处理这个任务。"
+
+policy:
+  allow_implicit_invocation: true
